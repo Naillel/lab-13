@@ -1,0 +1,13 @@
+cat > texto.txt << 'EOF'
+Hola a todos. Lorem lorem.
+Esto es un test.
+
+Más datos.
+Líneas.
+
+Y líneas.
+
+Y ya está.
+
+Buenas tardes profe Ivan como está, ponganos teja en el proyecto de multimedios
+EOF
