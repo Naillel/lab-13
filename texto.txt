@@ -1,4 +1,3 @@
-cat > texto.txt << 'EOF'
 Hola a todos. Lorem lorem.
 Esto es un test.
 
